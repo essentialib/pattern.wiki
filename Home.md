@@ -12,7 +12,7 @@ const isInteger = Pattern(_ => _
     )
 );
 ```
-See the Rules page for more syntax.
+See the [Rules](https://github.com/essentialib/pattern/wiki/Rules) page for more syntax.
   
 The Pattern function returns a `PatternEx` type.  
 Since `PatternEx` inherits from `RegExp`, all prototype functions of `RegExp` can be used as is. 
