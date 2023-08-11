@@ -1,4 +1,4 @@
-### startOfLine
+## startOfLine
 ```js
 startOfLine()
 ```
@@ -8,7 +8,7 @@ startOfLine()
 startOfLine() -> /^/
 ```
 
-### endOfLine
+## endOfLine
 ```js
 endOfLine()
 ```
@@ -18,7 +18,7 @@ endOfLine()
 endOfLine() -> /$/
 ```
 
-### or
+## or
 ```js
 or()
 ```
@@ -28,7 +28,7 @@ or()
 or() -> /|/
 ```
 
-### tab
+## tab
 ```js
 tab([min=null], [max=null])
 ```
@@ -46,7 +46,7 @@ tab(2) -> /\t{2,}/
 tab(2, 4) -> /\t{2,4}/
 ```
 
-### word
+## word
 ```js
 word([min=null], [max=null])
 ```
@@ -64,7 +64,7 @@ word(2) -> /\w{2,}/
 word(2, 4) -> /\w{2,4}/
 ```
 
-### notWord
+## notWord
 ```js
 notWord([min=null], [max=null])
 ```
@@ -82,7 +82,7 @@ notWord(2) -> /\W{2,}/
 notWord(2, 4) -> /\W{2,4}/
 ```
 
-### digit
+## digit
 ```js
 digit([min=null], [max=null])
 ```
@@ -100,7 +100,7 @@ digit(2) -> /\d{2,}/
 digit(2, 4) -> /\d{2,4}/
 ```
 
-### notDigit
+## notDigit
 ```js
 notDigit([min=null], [max=null])
 ```
@@ -118,7 +118,7 @@ notDigit(2) -> /\D{2,}/
 notDigit(2, 4) -> /\D{2,4}/
 ```
 
-### whitespace
+## whitespace
 ```js
 whitespace([min=null], [max=null])
 ```
@@ -136,7 +136,7 @@ whitespace(2) -> /\s{2,}/
 whitespace(2, 4) -> /\s{2,4}/
 ```
 
-### notWhitespace
+## notWhitespace
 ```js
 notWhitespace([min=null], [max=null])
 ```
@@ -154,7 +154,7 @@ notWhitespace(2) -> /\S{2,}/
 notWhitespace(2, 4) -> /\S{2,4}/
 ```
 
-### linebreak
+## linebreak
 ```js
 linebreak()
 ```
@@ -164,7 +164,7 @@ linebreak()
 linebreak() -> /(?:\r\n|\r|\n)/
 ```
 
-### br
+## br
 ```js
 br()
 ```
@@ -174,7 +174,7 @@ br()
 br() -> /(?:\r\n|\r|\n)/
 ```
 
-### then
+## then
 ```js
 then(item)
 ```
@@ -190,7 +190,7 @@ then('abc') -> /(?:abc)/
 then(p => p.find('abc')) -> /(?:abc)/
 ```
 
-### find
+## find
 ```js
 find(item)
 ```
@@ -206,7 +206,7 @@ find('abc') -> /(?:abc)/
 find(p => p.then('abc')) -> /(?:abc)/
 ```
 
-### anything
+## anything
 ```js
 anything()
 ```
@@ -216,7 +216,7 @@ anything()
 anything() -> /./
 ```
 
-### anythingBut
+## anythingBut
 ```js
 anythingBut(arguments - characters)
 ```
@@ -232,7 +232,7 @@ anythingBut('abc') -> /[^abc]/
 anythingBut('a', ['ㄱ', 'ㅎ']) -> /[^aㄱ-ㅎ]/
 ```
 
-### anythingOf
+## anythingOf
 ```js
 anythingOf(arguments - characters)
 ```
@@ -248,7 +248,7 @@ anythingOf('abc') -> /[abc]/
 anythingOf('a', ['ㄱ', 'ㅎ']) -> /[aㄱ-ㅎ]/
 ```
 
-### oneOrMore
+## oneOrMore
 ```js
 oneOrMore([str=null])
 ```
@@ -264,7 +264,7 @@ oneOrMore('abc') -> /(?:abc)+\/
 then('abc').oneOrMore() -> /(?:abc)+\/
 ```
 
-### noneOrMore
+## noneOrMore
 ```js
 noneOrMore([str=null])
 ```
@@ -280,7 +280,7 @@ noneOrMore('abc') -> /(?:abc)*\/
 then('abc').noneOrMore() -> /(?:abc)*\/
 ```
 
-### maybe
+## maybe
 ```js
 maybe([str=null])
 ```
@@ -296,7 +296,7 @@ maybe('abc') -> /(?:abc)?/
 then('abc').maybe() -> /(?:abc)?/
 ```
 
-### repeat
+## repeat
 ```js
 repeat(min, [max=null])
 ```
@@ -313,7 +313,7 @@ repeat(3) -> /{3,}/
 repeat(3, 5) -> /{3,5}/
 ```
 
-### capture
+## capture
 ```js
 capture([item=null], pattern)
 ```
