@@ -218,13 +218,13 @@ anything() -> /./
 
 ## anythingBut
 ```js
-anythingBut(arguments - characters)
+anythingBut(arguments)
 ```
 
 **Parameters**
 | name | type |
 |------|------|
-| arguments - characters | ...string|string[2] |
+| arguments | ...string|string[2] |
 
 **Examples**
 ```js
@@ -234,13 +234,13 @@ anythingBut('a', ['ㄱ', 'ㅎ']) -> /[^aㄱ-ㅎ]/
 
 ## anythingOf
 ```js
-anythingOf(arguments - characters)
+anythingOf(arguments)
 ```
 
 **Parameters**
 | name | type |
 |------|------|
-| arguments - characters | ...string|string[2] |
+| arguments | ...string|string[2] |
 
 **Examples**
 ```js
